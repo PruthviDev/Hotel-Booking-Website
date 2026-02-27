@@ -1,0 +1,140 @@
+/* Booking.css */
+.booking-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.back-btn {
+  padding: 10px 20px;
+  background-color: #666;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.back-btn:hover {
+  background-color: #555;
+}
+
+.booking-content {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+}
+
+.hotel-summary {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.selected-hotel {
+  margin-top: 20px;
+}
+
+.selected-hotel img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.hotel-summary-info h3 {
+  margin: 10px 0 5px;
+}
+
+.hotel-summary-info .rating {
+  color: #ff9800;
+}
+
+.hotel-summary-info .price {
+  color: #4CAF50;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.booking-form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.price-summary {
+  margin: 20px 0;
+  padding: 20px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.price-details p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.confirm-booking-btn {
+  width: 100%;
+  padding: 15px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.confirm-booking-btn:hover {
+  background-color: #45a049;
+}
+
+.booking-confirmed {
+  text-align: center;
+  padding: 50px;
+  background: white;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: 100px auto;
+}
+
+.booking-confirmed h2 {
+  color: #4CAF50;
+  margin-bottom: 20px;
+}
