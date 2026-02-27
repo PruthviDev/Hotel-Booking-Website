@@ -1,5 +1,5 @@
 import { Link, useLocation } from 'react-router-dom';
-import './Navbar.css'; // Create this CSS file for custom styles
+import './Navbar.css';
 
 function Navbar() {
   const location = useLocation();
@@ -42,6 +42,14 @@ function Navbar() {
                 to="/about"
               >
                 <i className="fas fa-info-circle me-1"></i> About
+              </Link>
+            </li>
+            <li className="nav-item mx-1">
+              <Link 
+                className={`nav-link px-3 py-2 rounded-pill ${location.pathname === '/searchpage' ? 'active-nav' : ''}`} 
+                to="/searchpage"
+              >
+                <i className="fas fa-search me-1"></i> Search
               </Link>
             </li>
             <li className="nav-item mx-1">

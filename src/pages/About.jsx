@@ -5,9 +5,7 @@ import Navbar from "../components/Navbar/Navbar";
 export default function About() {
   return (
     <div className="about-page">
-      <div>
-        <Navbar />
-      </div>
+      
 
       {/* Hero Section */}
       <section

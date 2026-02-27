@@ -1,10 +1,10 @@
 import { useState, useEffect } from 'react';
 import roomImage from '/src/assets/image2.jpg';
-import { Link, NavLink } from "react-router-dom";
+import { NavLink } from "react-router-dom";
 import Search from '../components/Searchbar/Search';
 import Navbar from '../components/Navbar/Navbar';
 import axios from 'axios';
-import './Home.css'; // Create this CSS file
+import './Home.css';
 
 const Home = () => {
   const [hotels, setHotels] = useState([]);
@@ -54,7 +54,7 @@ const Home = () => {
 
   return (
     <>
-      <Navbar />
+      {/* <Navbar /> */}
       
       <div className="search-wrapper">
         <Search />
@@ -62,7 +62,7 @@ const Home = () => {
 
       {/* HERO SECTION */}
       <section className="hero-section" style={{
-        backgroundImage: `linear-gradient(135deg, rgba(0,0,0,0.7) 0%, rgba(0,0,0,0.5) 100%), url('${roomImage}')`,
+        backgroundImage: `linear-gradient(135deg, rgba(0,20,40,0.85) 0%, rgba(0,50,80,0.75) 100%), url('${roomImage}')`,
       }}>
         <div className="container">
           <div className="hero-content">
@@ -84,7 +84,7 @@ const Home = () => {
         </div>
         <div className="hero-wave">
           <svg viewBox="0 0 1440 320">
-            <path fill="#ffffff" fillOpacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+            <path fill="#f8fafc" fillOpacity="1" d="M0,96L48,112C96,128,192,160,288,160C384,160,480,128,576,122.7C672,117,768,139,864,154.7C960,171,1056,181,1152,170.7C1248,160,1344,128,1392,112L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
           </svg>
         </div>
       </section>
@@ -190,7 +190,6 @@ const Home = () => {
               ))
             ) : (
               <>
-                {/* Static fallback rooms with improved styling */}
                 {[1, 2, 3].map((item) => (
                   <div key={item} className="room-card">
                     <div className="room-image">
@@ -295,6 +294,34 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      {/* FOOTER */}
+      <footer className="home-footer">
+        <div className="container">
+          <div className="footer-content">
+            <div className="footer-section">
+              <h3>About Us</h3>
+              <p>We provide the best hotel booking experience with premium accommodations worldwide.</p>
+            </div>
+            <div className="footer-section">
+              <h3>Quick Links</h3>
+              <ul>
+                <li><NavLink to="/">Home</NavLink></li>
+                <li><NavLink to="/about">About</NavLink></li>
+                <li><NavLink to="/searchpage">Search</NavLink></li>
+              </ul>
+            </div>
+            <div className="footer-section">
+              <h3>Contact</h3>
+              <p>Email: info@booking.com</p>
+              <p>Phone: +1 234 567 890</p>
+            </div>
+          </div>
+          <div className="footer-bottom">
+            <p>&copy; 2026 Booking.com. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
     </>
   );
 };

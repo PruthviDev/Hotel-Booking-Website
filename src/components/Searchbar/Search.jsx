@@ -90,12 +90,7 @@ const Search = () => {
     <div className="search-container">
       <div className="search-header">
         <h2>Hotel Search</h2>
-        <button 
-          onClick={() => navigate('/profile')} 
-          className="profile-nav-btn"
-        >
-          View Profile
-        </button>
+       
       </div>
       
       {/* Search Category Selector */}
